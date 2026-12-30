@@ -12,6 +12,7 @@ I'm a software engineer at CCTech in Pune, India, where I work on Autodesk Infra
 |---|---|---|
 | [Sketcher3D](https://github.com/ajaykumarjsr5521-beep/Sketcher3D_Csharp) | Creates, transforms and exports 3D shapes, using a geometry engine written from scratch | C#, WPF |
 | [CAD Sketcher](https://github.com/ajaykumarjsr5521-beep/CAD-Sketcher) | Draws 2D sketches on a snapping grid, with undo, zoom and file saving | C++, Qt |
+| [Geometry Shape Analyzer](https://github.com/ajaykumarjsr5521-beep/Geometry_Shape_Analyzer) | Draws circles, rectangles and triangles with OpenGL shaders, and calculates their area and perimeter | C++, OpenGL, Qt |
 | [InspectPro](https://github.com/ajaykumarjsr5521-beep/InspectPro) | Records part inspections and reports yield and the most common defects | C++, MFC, SQL Server |
 | [MRI Recon Lab](https://github.com/ajaykumarjsr5521-beep/mri-recon-lab) | Reconstructs MR images from undersampled, simulated scans and compares four methods | C++, PyTorch, ONNX Runtime |
 
